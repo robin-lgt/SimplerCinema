@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(where node *)",
+      "Bash(where npm *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\\\\\(x86\\\\\\)/**)",
+      "Bash(cmd.exe //c \"where node\")",
+      "Bash(cmd.exe /c \"where node\")",
+      "Bash(cmd.exe /c \"where npm\")",
+      "Bash(\"/c/Users/Robin/AppData/Local/fnm_multishells/\"*/node --version)",
+      "Read(//c/Users/Robin/AppData/Local/**)",
+      "Read(//c//**)",
+      "Read(//c/Users/Robin/**)",
+      "Bash(curl -s \"http://localhost:3000/api/movies\")",
+      "Bash(curl -s \"http://localhost:3001/api/movies\")",
+      "Bash(curl *)",
+      "Bash(node -e \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\); console.log\\('Total:',d.total_results,'films'\\); d.results.slice\\(0,10\\).forEach\\(m=>console.log\\('-',m.title,'\\('+m.release_date+'\\)'\\)\\)\")",
+      "Bash(node -e \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\); if\\(d.error\\) console.log\\('ERROR:',d.error\\); else { console.log\\(d.movies.length,'films trouvés:'\\); d.movies.slice\\(0,10\\).forEach\\(m=>console.log\\('-',m.title,'\\('+m.releaseDate+'\\)'\\)\\) }\")",
+      "Bash(dd *)",
+      "Bash(node -e ' *)",
+      "Bash(grep -oP 'https?://[^\"'\\\\''\\\\\\\\s]*' /tmp/cgr-home.html)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

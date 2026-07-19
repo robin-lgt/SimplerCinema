@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cinema-dark text-white min-h-screen;
+  }
+}
+
+@layer components {
+  .btn-filter {
+    @apply px-3 py-1.5 rounded-full text-sm font-medium transition-all duration-200;
+  }
+  .btn-filter-active {
+    @apply bg-cinema-accent text-white;
+  }
+  .btn-filter-inactive {
+    @apply bg-cinema-medium text-gray-300 hover:bg-cinema-accent/50;
+  }
+}
